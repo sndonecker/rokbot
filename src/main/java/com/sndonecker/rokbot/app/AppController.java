@@ -16,7 +16,6 @@ import java.util.LinkedList;
 
 public class AppController {
 
-    private boolean running = true;
     private boolean screenshotEnabled = false;
     private boolean textDetectionEnabled = false;
 
@@ -92,7 +91,6 @@ public class AppController {
     }
 
     private void shutdown() {
-        running = false;
         frame.dispose();
     }
 
